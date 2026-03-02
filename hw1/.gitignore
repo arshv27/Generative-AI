@@ -1,0 +1,28 @@
+# Training outputs
+handout/out/
+
+# Model weights
+*.pt
+*.pth
+
+# Wandb
+wandb/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated plots
+*.png
+
+# Data
+handout/input.txt
+
+# macOS
+.DS_Store
+
+# PDF assignment
+*.pdf
+
+# Latex
+latex_template/

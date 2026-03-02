@@ -1,0 +1,20 @@
+Image_Generation_Configs:
+    - model_path: ./ddpm_dit_cifar_100_epochs.pth
+      cfg: 3.0
+      save_path: ./pretrained_class_conditional_automobile_inference_cfg_3.0
+      classes:
+        - 1
+        - 1
+    - model_path: ./models/trained_qformer.pth
+      cfg: 3.0
+      save_path: ./water_vehicle_cross_attention
+      prompts:
+        - "a photo of a vehicle that goes in water"
+        - "a photo of a vehicle that goes in water"
+        - "a photo of a vehicle that goes in water"
+        - "a photo of a vehicle that goes in water"
+      gpt2_cache_dir: "./data"
+      attn_save_dir: ./red_airplane_cross_attention_attn_maps # remove attn_save_dir and attn_timesteps if you don't want to capture and save the attention maps
+      attn_timesteps:
+        - 500
+        - 100

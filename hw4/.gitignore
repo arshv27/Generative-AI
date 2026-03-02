@@ -1,0 +1,27 @@
+# Data and embeddings
+data/
+*.pt
+*.pth
+*.jsonl
+
+# Model checkpoints
+models/
+
+# Generated outputs
+contents_*/
+*_inference*/
+*_cross_attention*/
+*_attn_maps/
+
+# Wandb
+wandb/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Generated images
+*.png

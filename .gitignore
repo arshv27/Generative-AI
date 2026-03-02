@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Model weights and checkpoints (large files)
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Data files
+*.csv
+*.json
+*.jsonl
+data/
+!requirements.txt
+
+# Wandb logs
+wandb/
+
+# Training outputs
+out/
+results/
+models/
+contents_*/
+*_inference*/
+*_cross_attention*/
+*_attn_maps/
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+!plots/*.png
+
+# Latex
+*.aux
+*.log
+*.out
+*.pdf
+*.synctex.gz
+latex_template/
+
+# Misc
+*.zip
+*.tar.gz
+*.pkl
+*.pickle
