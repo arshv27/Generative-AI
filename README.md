@@ -1,6 +1,10 @@
 # Generative AI Course Projects - CMU
 
-A collection of projects completed as part of the Generative AI course at Carnegie Mellon University. These assignments cover fundamental to advanced concepts in generative models and transformer architectures.
+A collection of projects completed as part of the [Generative AI course (10-423/623/723)](https://www.cs.cmu.edu/~mgormley/courses/10423-f25/) at Carnegie Mellon University. These assignments cover fundamental to advanced concepts in generative models and transformer architectures.
+
+> **⚠️ Academic Integrity Notice for CMU Students**
+> 
+> If you are currently enrolled in or plan to take this course, **do not reference this repository** to complete your assignments. Per the course policy: *"It is explicitly forbidden to use any such sources, or to consult people who have solved these problems before."* Violations carry severe penalties including negative scores and potential dismissal. Complete your work independently and collaborate only as permitted by course guidelines.
 
 ## Projects Overview
 
